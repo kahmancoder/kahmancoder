@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28" result="blur" />
+    </filter>
+
+    <pattern id="dotGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#a78bfa" opacity="0.45" />
+    </pattern>
+
+    <style>
+      .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+      .key { fill: #0284c7; font-size: 11.5px; font-weight: 600; }
+      .val { fill: #1e293b; font-size: 11.5px; font-weight: 500; }
+      .label { fill: #475569; font-size: 11px; letter-spacing: 0.8px; }
+      .dots { stroke: #cbd5e1; stroke-width: 1.2; stroke-dasharray: 1.5 4.5; }
+    </style>
+  </defs>
+
+  <!-- Halos décoratifs -->
+  <circle cx="810" cy="48" r="55" fill="#c084fc" opacity="0.45" filter="url(#glow)" />
+  <circle cx="95" cy="455" r="55" fill="#38bdf8" opacity="0.30" filter="url(#glow)" />
+
+  <!-- Fenêtre principale -->
+  <rect x="20" y="20" width="880" height="470" rx="14" fill="#ffffff" stroke="url(#borderGrad)" stroke-width="2" />
+
+  <!-- Barre de titre macOS -->
+  <line x1="20" y1="62" x2="900" y2="62" stroke="#e2e8f0" stroke-width="1" />
+  <circle cx="44" cy="41" r="5.5" fill="#ff5f56" />
+  <circle cx="63" cy="41" r="5.5" fill="#ffbd2e" />
+  <circle cx="82" cy="41" r="5.5" fill="#27c93f" />
+  <text x="460" y="45" text-anchor="middle" class="mono" fill="#64748b" font-size="11.5">kahman@esp-ucad:~ / profile.sh --live</text>
+
+  <!-- Panneau gauche : VISUAL.MAP -->
+  <rect x="40" y="82" width="320" height="388" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.2" />
+  <text x="58" y="106" class="mono label">VISUAL.MAP</text>
+  <line x1="40" y1="120" x2="360" y2="120" stroke="#e2e8f0" stroke-width="1" />
+
+  <!-- Fond tramé + Visuel d'attente stylé -->
+  <rect x="54" y="134" width="292" height="316" rx="6" fill="url(#dotGrid)" />
+
+  <!-- Coins HUD -->
+  <path d="M 66 158 L 66 144 L 80 144" fill="none" stroke="#8b5cf6" stroke-width="1.5" />
+  <path d="M 320 144 L 334 144 L 334 158" fill="none" stroke="#8b5cf6" stroke-width="1.5" />
+  <path d="M 66 424 L 66 438 L 80 438" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+  <path d="M 320 438 L 334 438 L 334 424" fill="none" stroke="#06b6d4" stroke-width="1.5" />
+
+  <!-- Cercle radar + Avatar code -->
+  <circle cx="200" cy="272" r="88" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.55" />
+  <circle cx="200" cy="272" r="72" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5" />
+  <circle cx="200" cy="272" r="60" fill="url(#purpleGrad)" />
+  <text x="200" y="282" text-anchor="middle" class="mono" fill="#ffffff" font-size="30" font-weight="700">&lt;/&gt;</text>
+
+  <!-- Étiquette visuelle -->
+  <rect x="130" y="374" width="140" height="24" rx="12" fill="#ede9fe" stroke="#a78bfa" stroke-width="1" />
+  <text x="200" y="390" text-anchor="middle" class="mono" fill="#4c1d95" font-size="11" font-weight="600">@kahmancoder</text>
+  <text x="200" y="422" text-anchor="middle" class="mono" fill="#64748b" font-size="10">ESP / UCAD · ENGINEERING</text>
+
+  <line x1="56" y1="460" x2="344" y2="460" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="1.5 6" />
+
+  <!-- Panneau droit : SYSTEM.INFO -->
+  <text x="388" y="98" class="mono label">SYSTEM.INFO</text>
+  <circle cx="842" cy="94" r="4" fill="#fb7185" />
+  <text x="880" y="98" text-anchor="end" class="mono" fill="#64748b" font-size="10.5">LIVE</text>
+
+  <!-- Badge pseudo -->
+  <rect x="388" y="114" width="142" height="24" rx="12" fill="#ede9fe" stroke="#7dd3fc" stroke-width="1" />
+  <text x="459" y="130" text-anchor="middle" class="mono" fill="#1e293b" font-size="11">@kahmancoder</text>
+
+  <!-- Lignes d'informations -->
+  <text x="388" y="166" class="mono key">Subject</text>
+  <line x1="448" y1="163" x2="782" y2="163" class="dots" />
+  <text x="880" y="166" text-anchor="end" class="mono val">Kahman Coder</text>
+
+  <text x="388" y="190" class="mono key">Role</text>
+  <line x1="427" y1="187" x2="761" y2="187" class="dots" />
+  <text x="880" y="190" text-anchor="end" class="mono val">Élève Ingénieur</text>
+
+  <text x="388" y="214" class="mono key">Education</text>
+  <line x1="462" y1="211" x2="797" y2="211" class="dots" />
+  <text x="880" y="214" text-anchor="end" class="mono val">ESP / UCAD</text>
+
+  <text x="388" y="238" class="mono key">Experience</text>
+  <line x1="469" y1="235" x2="761" y2="235" class="dots" />
+  <text x="880" y="238" text-anchor="end" class="mono val">Élève Ingénieur</text>
+
+  <text x="388" y="262" class="mono key">Status</text>
+  <line x1="441" y1="259" x2="811" y2="259" class="dots" />
+  <text x="880" y="262" text-anchor="end" class="mono val">Learning</text>
+
+  <text x="388" y="286" class="mono key">ToolChain</text>
+  <line x1="462" y1="283" x2="655" y2="283" class="dots" />
+  <text x="880" y="286" text-anchor="end" class="mono val">Git · Docker · Linux · VS Code</text>
+
+  <text x="388" y="310" class="mono key">Core.Lang</text>
+  <line x1="462" y1="307" x2="655" y2="307" class="dots" />
+  <text x="880" y="310" text-anchor="end" class="mono val">Python · C · Java · TypeScript</text>
+
+  <text x="388" y="334" class="mono key">Core.Frontend</text>
+  <line x1="491" y1="331" x2="726" y2="331" class="dots" />
+  <text x="880" y="334" text-anchor="end" class="mono val">React · Tailwind CSS</text>
+
+  <text x="388" y="358" class="mono key">Core.Backend</text>
+  <line x1="484" y1="355" x2="704" y2="355" class="dots" />
+  <text x="880" y="358" text-anchor="end" class="mono val">Node.js · FastAPI · PHP</text>
+
+  <text x="388" y="382" class="mono key">Core.Database</text>
+  <line x1="491" y1="379" x2="669" y2="379" class="dots" />
+  <text x="880" y="382" text-anchor="end" class="mono val">PostgreSQL · MySQL · MongoDB</text>
+
+  <text x="388" y="406" class="mono key">Grid.GitHub</text>
+  <line x1="476" y1="403" x2="782" y2="403" class="dots" />
+  <text x="880" y="406" text-anchor="end" class="mono val">@kahmancoder</text>
+
+  <!-- Pied du panneau droit -->
+  <rect x="388" y="436" width="168" height="28" rx="14" fill="#ffffff" stroke="#7dd3fc" stroke-width="1" />
+  <text x="405" y="454" class="mono" fill="#334155" font-size="11" font-weight="600">PY</text>
+  <text x="433" y="454" class="mono" fill="#334155" font-size="11" font-weight="600">REACT</text>
+  <line x1="433" y1="458" x2="467" y2="458" stroke="#06b6d4" stroke-width="1.5" />
+  <text x="482" y="454" class="mono" fill="#334155" font-size="11" font-weight="600">DOCKER</text>
+
+  <text x="880" y="454" text-anchor="end" class="mono label">TYPE / CHECK / SHIP</text>
+</svg>
